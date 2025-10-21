@@ -1,0 +1,33 @@
+/* Tag selector (10+ tags) */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 0;
+}
+header, nav, section, footer, h1, h2, p, a, ul, li, form {
+  color: #333;
+}
+
+/* ID selectors */
+#header { background-color: #4CAF50; padding: 20px; }
+#title { color: white; }
+#navbar a { margin: 0 10px; color: white; text-decoration: none; }
+#about { padding: 20px; }
+#skills { background-color: #e8f5e9; padding: 20px; }
+#footer { text-align: center; background: #222; color: white; padding: 10px; }
+
+/* Class selectors */
+.header, .navbar, .project-section, .project-card, .footer, .main-title, .project-title, .project-desc, .footer-text {
+  font-family: Arial, sans-serif;
+}
+.header { background-color: #2196F3; color: white; padding: 20px; }
+.navbar a { color: white; margin: 0 10px; text-decoration: none; }
+.project-card {
+  background: white;
+  margin: 15px;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+.footer { text-align: center; background: #111; color: #ccc; padding: 15px; }
